@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beity | My Account</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>Bei<span>ty</span></h2>
+  <div class="nav-links">
+    <a href="index.html#homes">Explore Homes</a>
+    <a href="home.html">My Account</a>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="card home-card">
+    <h2 id="welcomeText">Loading...</h2>
+    <p id="roleText" class="section-description"></p>
+
+    <button onclick="window.location.href='index.html#homes'">Browse Homes</button>
+    <button id="hostBtn" style="display:none" onclick="window.location.href='host.html'">Host Dashboard</button>
+    <button id="adminBtn" style="display:none" onclick="window.location.href='admin.html'">Admin Panel</button>
+    <button id="logoutBtn" class="grey-btn" style="display:none">Logout</button>
+  </div>
+
+  <div class="card">
+    <h3>My Bookings</h3>
+    <p id="bookingsMessage" class="message"></p>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Home</th>
+            <th>Check-in</th>
+            <th>Check-out</th>
+            <th>Guests</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="bookingsBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

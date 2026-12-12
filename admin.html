@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beity | Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>Bei<span>ty</span></h2>
+  <div class="nav-links">
+    <a href="index.html#homes">Explore Homes</a>
+    <a href="home.html">My Account</a>
+  </div>
+</nav>
+
+<div class="page">
+  <h2 class="page-title">Admin Panel</h2>
+  <p id="pageMessage" class="error"></p>
+
+  <div class="card">
+    <h3>Homes Waiting for Review</h3>
+    <p class="muted">Check the tourism licence number before approving a home.</p>
+    <p id="reviewMessage" class="message"></p>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Place</th>
+            <th>Host</th>
+            <th>Licence</th>
+            <th>Price / night</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="pendingBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Users</h3>
+    <p id="usersMessage" class="message"></p>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="usersBody"></tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top: 20px;">Add a User</h3>
+    <form id="userForm" novalidate>
+      <div class="form-grid">
+        <div class="input-group">
+          <label for="newName">Name</label>
+          <input type="text" id="newName" />
+        </div>
+
+        <div class="input-group">
+          <label for="newEmail">Email</label>
+          <input type="email" id="newEmail" />
+        </div>
+
+        <div class="input-group">
+          <label for="newPassword">Password</label>
+          <input type="password" id="newPassword" />
+        </div>
+
+        <div class="input-group">
+          <label for="newRole">Role</label>
+          <select id="newRole">
+            <option value="guest">guest</option>
+            <option value="host">host</option>
+            <option value="admin">admin</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit">Add User</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>Security Log (latest 100)</h3>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Event</th>
+            <th>User ID</th>
+            <th>Email</th>
+            <th>IP address</th>
+          </tr>
+        </thead>
+        <tbody id="logsBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

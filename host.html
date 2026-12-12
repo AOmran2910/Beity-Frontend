@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beity | Host Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>Bei<span>ty</span></h2>
+  <div class="nav-links">
+    <a href="index.html#homes">Explore Homes</a>
+    <a href="home.html">My Account</a>
+  </div>
+</nav>
+
+<div class="page">
+  <h2 class="page-title">Host Dashboard</h2>
+  <p id="pageMessage" class="error"></p>
+
+  <div class="card">
+    <h3>Add a Home</h3>
+    <p class="muted">Your home is checked by an admin (licence number) before guests can see it.</p>
+
+    <form id="listingForm" novalidate>
+      <div class="input-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" placeholder="Sea-view chalet in Sahel" />
+      </div>
+
+      <div class="form-grid">
+        <div class="input-group">
+          <label for="location">Place</label>
+          <input type="text" id="location" placeholder="North Coast" />
+        </div>
+
+        <div class="input-group">
+          <label for="licenseNumber">Tourism licence number</label>
+          <input type="text" id="licenseNumber" placeholder="TEC-2026-0001" />
+        </div>
+
+        <div class="input-group">
+          <label for="maxGuests">Max guests</label>
+          <input type="number" id="maxGuests" min="1" max="20" value="4" />
+        </div>
+
+        <div class="input-group">
+          <label for="bedrooms">Bedrooms</label>
+          <input type="number" id="bedrooms" min="0" max="20" value="2" />
+        </div>
+      </div>
+
+      <div class="input-group short-input">
+        <label for="pricePerNight">Price per night (EGP)</label>
+        <input type="number" id="pricePerNight" min="1" value="3000" />
+      </div>
+
+      <div class="input-group">
+        <label for="description">Description</label>
+        <textarea id="description" rows="3" placeholder="What makes your home special?"></textarea>
+      </div>
+
+      <button type="submit">Send for Review</button>
+      <p id="formMessage" class="message"></p>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>My Homes</h3>
+    <p id="homesMessage" class="message"></p>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Place</th>
+            <th>Price / night</th>
+            <th>Licence</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="homesBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Booking Requests</h3>
+    <p id="requestsMessage" class="message"></p>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Home</th>
+            <th>Guest</th>
+            <th>Dates</th>
+            <th>Guests</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="requestsBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="host.js"></script>
+</body>
+</html>

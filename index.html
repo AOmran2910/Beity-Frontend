@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beity | Licensed Holiday Homes in Egypt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Bei<span>ty</span></h2>
+        <div class="nav-links">
+            <a href="#homes">Explore Homes</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="home.html">My Account</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Find a Licensed Holiday Home in Egypt</h1>
+        <p>Every home on Beity has a tourism licence checked by our team.</p>
+        <a href="#homes" class="hero-btn">Explore Homes</a>
+    </header>
+
+    <section id="homes" class="homes-section">
+
+        <h2>Our Holiday Homes</h2>
+
+        <p class="section-description">
+            Search by place, then open a home to check your dates and book.
+        </p>
+
+        <div id="lastViewed" class="last-viewed"></div>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Where to? e.g. North Coast">
+            <button onclick="getListings()">Search</button>
+            <button class="grey-btn" onclick="showAll()">Show All</button>
+        </div>
+
+        <div id="result" class="homes-container">
+            <p class="placeholder">Loading homes...</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Beity. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
